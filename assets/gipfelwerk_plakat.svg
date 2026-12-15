@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="rgb(255,183,94)"/>
+      <stop offset="0.45" stop-color="rgb(255,128,92)"/>
+      <stop offset="1" stop-color="rgb(120,70,140)"/>
+    </linearGradient>
+    <linearGradient id="m1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="rgb(92,62,128)"/>
+      <stop offset="1" stop-color="rgb(60,40,95)"/>
+    </linearGradient>
+    <linearGradient id="m2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="rgb(40,52,92)"/>
+      <stop offset="1" stop-color="rgb(25,32,64)"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#sky)"/>
+  <circle cx="455" cy="345" r="58" fill="rgb(255,236,170)" opacity="0.95"/>
+  <!-- ferne Kette -->
+  <path d="M0 470 L70 400 L120 430 L190 340 L250 410 L300 370 L360 430 L430 330 L500 410 L560 380 L600 420 L600 800 L0 800 Z" fill="url(#m1)" opacity="0.9"/>
+  <!-- Hauptgipfel -->
+  <path d="M0 560 L110 470 L170 500 L300 300 L360 380 L400 350 L500 470 L560 450 L600 490 L600 800 L0 800 Z" fill="url(#m2)"/>
+  <path d="M300 300 L336 348 L318 342 L304 360 L290 344 L272 350 Z" fill="rgb(240,244,250)"/>
+  <!-- Vordergrund -->
+  <path d="M0 640 Q150 590 300 630 T600 610 L600 800 L0 800 Z" fill="rgb(16,22,44)"/>
+  <!-- Wanderer -->
+  <g fill="rgb(16,22,44)" transform="translate(430,560)">
+    <circle cx="0" cy="0" r="9"/>
+    <path d="M-6 10 L8 10 L12 42 L4 42 L2 28 L-2 42 L-10 42 Z"/>
+    <path d="M-8 12 L-20 30 L-16 32 L-4 18 Z"/>
+    <rect x="14" y="8" width="2.5" height="46" transform="rotate(12 15 30)"/>
+    <path d="M-10 12 L-18 14 L-18 34 L-8 32 Z"/>
+  </g>
+  <!-- Logo -->
+  <g transform="translate(60,70)">
+    <path d="M0 50 L26 10 L38 28 L48 16 L72 50 Z" fill="rgb(255,255,255)"/>
+    <text x="88" y="44" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="3" fill="rgb(255,255,255)">GIPFELWERK</text>
+  </g>
+  <!-- Slogan -->
+  <text x="60" y="190" font-family="Helvetica, Arial, sans-serif" font-size="52" font-weight="800" fill="rgb(255,255,255)">Ausrüstung,</text>
+  <text x="60" y="248" font-family="Helvetica, Arial, sans-serif" font-size="52" font-weight="800" fill="rgb(255,255,255)">die passt.</text>
+  <!-- Fusszeile -->
+  <text x="60" y="715" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="rgb(255,255,255)">Wandersaison 2026</text>
+  <text x="60" y="745" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="rgb(210,215,235)">Online und in 12 Filialen</text>
+  <rect x="452" y="726" width="112" height="30" rx="15" fill="rgb(214,120,0)"/>
+  <text x="508" y="747" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="rgb(255,255,255)">fiktiv</text>
+</svg>
