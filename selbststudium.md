@@ -30,7 +30,7 @@ Welche aktiven Kunden zeigen dasselbe Muster: mindestens eine Support-Anfrage mi
 Öffnet Genie Code, startet einen neuen Chat und schickt diesen Text ab. Lasst den Tab offen, solange Genie arbeitet.
 
 ```text
-Erstelle ein Dashboard mit dem Namen "Gipfelwerk Retouren" aus den Tabellen im Schema workspace.gipfelwerk. Beachte die Beschreibungen der Tabellen und Spalten. Das Dashboard ist für die CEO und hat eine Seite.
+Erstelle ein Dashboard mit dem Namen "Gipfelwerk Retouren" aus den Tabellen im Katalog gipfelwerk. Beachte die Beschreibungen der Tabellen und Spalten. Das Dashboard ist für die CEO und hat eine Seite.
 
 Zeige nur Retouren (typ = Retoure) aus dem Jahr 2026:
 1. Eine grosse Zahl: Anzahl Retouren in der Romandie
@@ -70,10 +70,10 @@ Wie viel zugeordneten Umsatz brachte jede Kampagne pro Franken Budget? Sortiere 
 1. Öffnet Genie Code, startet einen neuen Chat und schickt diesen Text ab:
 
 ```text
-Lade zwei CSV-Dateien aus dem Internet und speichere sie als Tabellen im Schema workspace.gipfelwerk. Erstelle dafür ein neues Python-Notebook mit dem Namen "gipfelwerk_zusatzdaten" und führe es aus.
+Lade zwei CSV-Dateien aus dem Internet und speichere sie als Tabellen im Katalog gipfelwerk. Erstelle dafür ein neues Python-Notebook mit dem Namen "gipfelwerk_zusatzdaten" und führe es aus.
 
-- https://raw.githubusercontent.com/stefanko-ch/gipfelwerk/main/daten/schuhgroessen.csv -> schuhgroessen
-- https://raw.githubusercontent.com/stefanko-ch/gipfelwerk/main/daten/suchanfragen.csv -> suchanfragen
+- https://raw.githubusercontent.com/stefanko-ch/gipfelwerk/main/daten/schuhgroessen.csv -> gipfelwerk.verkauf.schuhgroessen
+- https://raw.githubusercontent.com/stefanko-ch/gipfelwerk/main/daten/suchanfragen.csv -> gipfelwerk.marketing.suchanfragen
 
 Lies jede Datei mit pandas.read_csv und speichere sie mit spark.createDataFrame(...).write.mode("overwrite").saveAsTable(...). Speichere die Spalte datum als Datum (DATE). Ändere keine Werte und keine anderen Tabellen.
 
@@ -97,7 +97,7 @@ Zeige mir am Schluss nur eine Übersicht: Tabellenname und Anzahl Zeilen.
 ```
 
 2. Kontrolle: `schuhgroessen` hat 2'161 Zeilen, `suchanfragen` 8'432.
-3. Fügt beide Tabellen eurem Genie Agent hinzu: **Configure**, **Data**, **Add**.
+3. Fügt beide Tabellen (aus `verkauf` und `marketing`) eurem Genie Agent hinzu: **Configure**, **Data**, **Add**.
 
 Klappt das Laden nicht, hilft [Plan B](plan_b/README.md).
 
@@ -105,7 +105,7 @@ Klappt das Laden nicht, hilft [Plan B](plan_b/README.md).
 
 ## Aufgabe 4: Welche Grösse sollen wir empfehlen?
 
-Im Kurs habt ihr herausgefunden, warum der Trailschuh Lumo zurückkommt. Könnte Gipfelwerk das verhindern?
+Im Kurs habt ihr herausgefunden, warum der Trailschuh Lumo zurückkommt. Könnte Gipfelwerk das verhindern? Und wie schlimm ist es wirklich? In den bisherigen Daten steht nur, wie viele Schuhe insgesamt verkauft wurden. Die neue Tabelle sagt, wie viele davon Lumos waren.
 
 ```text
 Vergleiche beim Trailschuh Lumo zwei Gruppen: Kunden, die ihre übliche Grösse bestellt haben, und Kunden, die eine Nummer grösser bestellt haben. Wie viele Bestellungen gab es je Gruppe, und wie viel Prozent davon kamen zurück?

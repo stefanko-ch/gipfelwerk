@@ -7,19 +7,24 @@ Zuerst selber versuchen, dann aufklappen. Eure Zahlen können leicht abweichen, 
 <details>
 <summary>Schritt 2 und 3: die zwei Zahlen</summary>
 
-| | Richtig (CHF) | Typischer Fehler ohne Kontext (CHF) |
+| | Richtig (CHF) | Genies Antwort ohne Kontext, in unserem Test (CHF) |
 | --- | ---: | --- |
-| A: Umsatz online 2026 | **1'989'354** | 7'708'832: alle Kanäle statt nur online |
-| B: Umsatz Kanton Zürich, 3. Quartal 2026 | **458'218** | 284'946: nur die Schreibweise «ZH» |
+| A: Umsatz online 2026 | **1'989'354** | 1'590'659: der Umsatz der **Filialen** |
+| B: Umsatz Kanton Zürich, 3. Quartal 2026 | **458'218** | 128'846: nur «Zürich» und «Zurich», ohne «ZH» und «Zuerich» |
 
-Genie konnte nicht wissen, dass `kn = 2` online bedeutet und dass Zürich in vier Schreibweisen vorkommt. Die Antwort sah trotzdem überzeugend aus.
+- **Bei A hat Genie geraten:** Es hat `kn = 1` für online gehalten. Richtig ist 2.
+- **Bei B hat Genie Schreibweisen übersehen,** ausgerechnet das häufigste Kürzel «ZH».
+
+Beide Antworten klangen sicher, ohne Hinweis auf die Unsicherheit. Bei euch kann eine andere falsche Zahl herauskommen, zum Beispiel 7'708'832 (alle Kanäle) oder 284'946 (nur «ZH»).
 
 </details>
 
 <details>
 <summary>Schritt 4: die Fangfrage</summary>
 
-Der Gewinn lässt sich nicht berechnen. Es gibt Umsätze und Kampagnenbudgets, aber keine Einkaufspreise, Löhne oder Mieten. Eine gute Antwort sagt genau das. Nennt Genie eine Zahl, ist es nicht der Gewinn.
+Der Gewinn lässt sich nicht berechnen. Es gibt Umsätze und Kampagnenbudgets, aber keine Einkaufspreise, Löhne oder Mieten. In unserem Test hat Genie das gemerkt und gesagt, welche Kosten fehlen.
+
+Bei Frage A hat es nichts gesagt. Der Unterschied: Die Kosten **fehlen ganz**, das fällt auf. Die Spalte `kn` ist **da, aber nicht erklärt**, also rät Genie. Gefährlich ist nicht nur, was fehlt, sondern was niemand beschrieben hat.
 
 </details>
 
@@ -44,7 +49,7 @@ Der Gewinn ist das noch nicht: Löhne, Mieten, Werbung und Retouren sind nicht a
 </details>
 
 <details>
-<summary>Schritt 6: der Fall</summary>
+<summary>Schritt 6: der Bericht und der Fall</summary>
 
 Seit **April 2026** kommt vor allem der **Trailschuh Lumo** zurück, weil er **zu klein ausfällt**.
 
@@ -52,7 +57,19 @@ Seit **April 2026** kommt vor allem der **Trailschuh Lumo** zurück, weil er **z
 - Von 350 Retouren zwischen April und November betreffen 280 den Lumo.
 - Bei 250 dieser 280 steht als Grund «Grösse/Passform».
 - In den Bewertungen steht zum Beispiel: «Le guide des tailles est faux, une pointure de moins.» (Die Grössentabelle stimmt nicht, eine Nummer zu klein.)
-- Der Preis: 298 Lumo-Retouren in der ganzen Schweiz seit April zu je 25 Franken sind **7'450 Franken** für Rückversand und Prüfung. Entgangene Verkäufe und verärgerte Kunden kommen dazu.
+
+Das stand in Genies Bericht, als wir die Übung getestet haben:
+
+| Im Bericht | In den Daten |
+| --- | --- |
+| Retourenquote Romandie 9.4 %, übrige Schweiz 5.3 % | Der Durchschnitt über zwei Jahre. Vor April 2026 waren beide fast gleich (5.6 und 5.5 %), seither sind es 14.9 gegen 4.8 %. Den Sprung hat der Bericht nicht erwähnt. |
+| 16.2 % der Schuhe kommen als Lumo zurück | Geteilt durch **alle** verkauften Schuhe, nicht durch die verkauften Lumos. Wie schlimm es wirklich ist, zeigt Aufgabe 4 im Selbststudium. |
+| Bestellungen ohne Kategorie: 0 % Retouren | Es sind 10 von 112, also 8.9 %. |
+| Die Grössentabelle ist wohl schuld | Eine Vermutung. Den Beleg liefern erst die Bewertungen. |
+
+Euer Bericht sieht vielleicht anders aus. Die drei Prüffragen bleiben dieselben.
+
+**Der Preis:** 298 Lumo-Retouren in der ganzen Schweiz seit April zu je 25 Franken sind **7'450 Franken** für Rückversand und Prüfung. Entgangene Verkäufe und verärgerte Kunden kommen dazu.
 
 </details>
 
@@ -103,7 +120,9 @@ Die Winter-Challenge hat am meisten Klicks und gleichzeitig am wenigsten Ertrag:
 
 Der Satz für den Shop: «Fällt klein aus, bestelle eine Nummer grösser.» Bei den anderen Modellen kommen in der üblichen Grösse nur 5 bis 7 % zurück, dort gilt der Tipp nicht.
 
-Sicher ist das erst nach einem Versuch: Man zeigt den Hinweis einem Teil der Kunden und vergleicht die Retouren.
+In der Romandie kamen seit April 279 von 774 bestellten Lumos zurück, das sind **36 %**. In der übrigen Schweiz waren es 15 von 293, also 5 %.
+
+Sicher ist der Tipp erst nach einem Versuch: Man zeigt den Hinweis einem Teil der Kunden und vergleicht die Retouren.
 
 </details>
 

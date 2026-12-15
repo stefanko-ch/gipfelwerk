@@ -4,7 +4,7 @@
 
 Ihr seid das neue Datenteam der **Gipfelwerk AG**, eines Schweizer Sport- und Outdoor-Händlers. Die CEO will zwei Zahlen und eine Erklärung:
 
-> Warum kommen in der Romandie so viele Schuhe zurück?
+> Warum haben wir in der Romandie so viele Retouren?
 
 Ihr findet es heraus, ohne eine Zeile Code zu schreiben. Ihr arbeitet mit **Genie**, der KI in Databricks, und kopiert dafür drei Texte von dieser Seite.
 
@@ -30,14 +30,18 @@ Ladet keine Daten aus eurem Unternehmen hoch. Das Konto ist nur zum Üben da.
 ```text
 Lade fünf CSV-Dateien aus dem Internet und speichere sie als Tabellen. Erstelle dafür ein neues Python-Notebook mit dem Namen "gipfelwerk_laden" und führe es aus.
 
-Ziel: Katalog "workspace", Schema "gipfelwerk". Lege das Schema an, falls es noch nicht existiert.
+Führe im Notebook zuerst genau diese SQL-Befehle aus, jeden einzeln mit spark.sql(...):
+CREATE CATALOG IF NOT EXISTS gipfelwerk
+CREATE SCHEMA IF NOT EXISTS gipfelwerk.verkauf
+CREATE SCHEMA IF NOT EXISTS gipfelwerk.kundendienst
+CREATE SCHEMA IF NOT EXISTS gipfelwerk.marketing
 
-Dateien und Tabellennamen:
-- https://raw.githubusercontent.com/stefanko-ch/gipfelwerk/main/daten/verkaeufe.csv -> verkaeufe
-- https://raw.githubusercontent.com/stefanko-ch/gipfelwerk/main/daten/kunden.csv -> kunden
-- https://raw.githubusercontent.com/stefanko-ch/gipfelwerk/main/daten/retouren_tickets.csv -> retouren_tickets
-- https://raw.githubusercontent.com/stefanko-ch/gipfelwerk/main/daten/bewertungen.csv -> bewertungen
-- https://raw.githubusercontent.com/stefanko-ch/gipfelwerk/main/daten/kampagnen.csv -> kampagnen
+Dateien und Tabellen:
+- https://raw.githubusercontent.com/stefanko-ch/gipfelwerk/main/daten/verkaeufe.csv -> gipfelwerk.verkauf.verkaeufe
+- https://raw.githubusercontent.com/stefanko-ch/gipfelwerk/main/daten/kunden.csv -> gipfelwerk.verkauf.kunden
+- https://raw.githubusercontent.com/stefanko-ch/gipfelwerk/main/daten/retouren_tickets.csv -> gipfelwerk.kundendienst.retouren_tickets
+- https://raw.githubusercontent.com/stefanko-ch/gipfelwerk/main/daten/bewertungen.csv -> gipfelwerk.kundendienst.bewertungen
+- https://raw.githubusercontent.com/stefanko-ch/gipfelwerk/main/daten/kampagnen.csv -> gipfelwerk.marketing.kampagnen
 
 So gehst du vor:
 - Lies jede Datei mit pandas.read_csv direkt von der Adresse und speichere sie mit spark.createDataFrame(...).write.mode("overwrite").saveAsTable(...).
@@ -54,13 +58,15 @@ Zeige mir am Schluss nur eine Übersicht: Tabellenname und Anzahl Zeilen.
 
 **Kontrolle:** Die Zahlen müssen genau stimmen.
 
-| Tabelle | Zeilen |
-| --- | ---: |
-| verkaeufe | 28'248 |
-| kunden | 4'000 |
-| retouren_tickets | 4'432 |
-| bewertungen | 3'485 |
-| kampagnen | 11 |
+| Abteilung (Schema) | Tabelle | Zeilen |
+| --- | --- | ---: |
+| verkauf | verkaeufe | 28'248 |
+| verkauf | kunden | 4'000 |
+| kundendienst | retouren_tickets | 4'432 |
+| kundendienst | bewertungen | 3'485 |
+| marketing | kampagnen | 11 |
+
+Die Daten liegen wie in einer echten Firma bei verschiedenen Abteilungen.
 
 Klappt es nicht, schreibt an Genie: «Es hat nicht funktioniert, bitte prüfe den Fehler und versuche es nochmals.» Hilft auch das nicht, nehmt [Plan B](plan_b/README.md).
 
@@ -69,7 +75,7 @@ Klappt es nicht, schreibt an Genie: «Es hat nicht funktioniert, bitte prüfe de
 ## Schritt 2: Fragen ohne Kontext
 
 1. Klickt links im Menü auf **Genie Agents**, dann oben rechts auf **New**.
-2. Wählt die fünf Tabellen aus `workspace` › `gipfelwerk` und klickt auf **Create**.
+2. Öffnet den Katalog `gipfelwerk` und wählt alle fünf Tabellen aus den drei Abteilungen `verkauf`, `kundendienst` und `marketing`. Klickt dann auf **Create**.
 3. Genie schlägt euch Beschreibungen und Beispiele vor. **Nehmt nichts davon an.** Das ist wichtig für das Experiment.
 4. Stellt diese zwei Fragen und schreibt die Antworten auf:
 
@@ -104,7 +110,7 @@ Genie kennt bisher nur Spalten wie `kn` und `st`. Jetzt erklärt ihr, was sie be
 **Prompt 2**
 
 ```text
-Schreibe Beschreibungen zu den Tabellen im Schema workspace.gipfelwerk. Nimm genau die Texte unten. Speichere sie als Kommentare der Tabellen und Spalten in Unity Catalog. Ändere keine Daten und erfinde keine weiteren Beschreibungen.
+Schreibe Beschreibungen zu den fünf Tabellen im Katalog gipfelwerk (Schemas verkauf, kundendienst und marketing). Nimm genau die Texte unten. Speichere sie als Kommentare der Tabellen und Spalten in Unity Catalog. Ändere keine Daten und erfinde keine weiteren Beschreibungen.
 
 Tabelle verkaeufe: Alle Bestellungen von Januar 2025 bis November 2026, eine Zeile pro Bestellung. Umsatz = Summe von betr ohne stornierte Bestellungen (st = 9).
 - bestell_id: Eindeutige Nummer der Bestellung.
@@ -138,7 +144,7 @@ Zeige mir am Schluss die gespeicherten Beschreibungen der Tabelle verkaeufe.
 3. Öffnet euren Genie Agent wieder, startet auch dort einen **neuen Chat** und stellt Frage A und Frage B nochmals.
 4. Schreibt die neuen Zahlen neben die alten an die Tafel.
 
-**Was hat sich verändert, und warum?**
+**Was hat sich verändert, und warum?** Klickt bei beiden Antworten auf das kleine Symbol neben der Zahl. Dort steht, wonach Genie gesucht hat. Vergleicht, was bei `kn` und bei `kanton` steht.
 
 ---
 
@@ -148,20 +154,23 @@ Zeige mir am Schluss die gespeicherten Beschreibungen der Tabelle verkaeufe.
 Wie viel Gewinn haben wir 2026 gemacht?
 ```
 
-Schaut genau hin: Woher nimmt Genie die Antwort? Steht das wirklich in unseren Daten?
+Merkt Genie, dass etwas fehlt? Und warum hat es bei Frage A im ersten Versuch **nicht** gesagt, dass es die Spalte `kn` nicht versteht?
 
 ---
 
 ## Schritt 5: Daten kombinieren
 
-Für den Gewinn fehlen die Kosten. Die Buchhaltung schickt euch eine kleine Tabelle mit sieben Zeilen. Jetzt verbindet ihr sie mit den Verkäufen.
+Für den Gewinn fehlen die Kosten. Die Finanzabteilung schickt euch eine kleine Tabelle mit sieben Zeilen. Jetzt verbindet ihr sie mit den Verkäufen.
 
 1. Geht zu Genie Code, startet einen **neuen Chat** und schickt Prompt 3 ab.
 
 **Prompt 3**
 
 ```text
-Lade eine CSV-Datei aus dem Internet und speichere sie als Tabelle workspace.gipfelwerk.kosten. Erstelle dafür ein neues Python-Notebook mit dem Namen "gipfelwerk_kosten" und führe es aus.
+Lade eine CSV-Datei aus dem Internet und speichere sie als Tabelle gipfelwerk.finanzen.kosten. Erstelle dafür ein neues Python-Notebook mit dem Namen "gipfelwerk_kosten" und führe es aus.
+
+Führe im Notebook zuerst diesen SQL-Befehl mit spark.sql(...) aus:
+CREATE SCHEMA IF NOT EXISTS gipfelwerk.finanzen
 
 Datei: https://raw.githubusercontent.com/stefanko-ch/gipfelwerk/main/daten/kosten.csv
 
@@ -177,7 +186,7 @@ Tabelle kosten: Kosten pro Produktkategorie, eine Zeile pro Kategorie. Verbindun
 Zeige mir am Schluss die Tabelle kosten.
 ```
 
-2. Öffnet euren Genie Agent, klickt auf **Configure**, dann auf **Data** und fügt mit **Add** die Tabelle `kosten` hinzu.
+2. Öffnet euren Genie Agent, klickt auf **Configure**, dann auf **Data** und fügt mit **Add** die Tabelle `kosten` aus der Abteilung `finanzen` hinzu.
 3. Überlegt zuerst selbst: Womit verdient Gipfelwerk am meisten? Startet dann einen **neuen Chat** und fragt:
 
 ```text
@@ -188,48 +197,51 @@ Wie viel Umsatz und wie viel Deckungsbeitrag brachte jede Kategorie im Jahr 2026
 
 ---
 
-## Schritt 6: Den Fall lösen
+## Schritt 6: Den Bericht prüfen
 
-**Warum kommen in der Romandie so viele Schuhe zurück?** Fragt Genie, was ihr wollt. Fragt auch nach, wenn eine Antwort komisch wirkt.
+Zurück zur Frage der CEO. Startet einen **neuen Chat** und stellt sie Genie:
 
-Ihr habt den Fall gelöst, wenn ihr diesen Satz ergänzen könnt:
+```text
+Warum haben wir in der Romandie so viele Retouren?
+```
 
-> Seit ________ kommt vor allem ________ zurück, weil ________.
+Genie schreibt euch einen ganzen Bericht, vielleicht mit Diagrammen und Empfehlungen. Er klingt überzeugend. **Schickt ihn noch nicht der CEO**, sondern prüft ihn mit eigenen Fragen:
+
+1. **War das schon immer so?** Der Bericht zeigt womöglich nur einen Durchschnitt.
+2. **Was steckt genau dahinter?** Eine Region, eine Kategorie oder ein einzelnes Produkt?
+3. **Wo ist der Beweis?** Was ist belegt, und was vermutet Genie nur?
+
+Dann schreibt ihr der CEO einen Satz:
+
+> Seit ________ kommt vor allem ________ zurück, weil ________. Das sehen wir an ________.
 
 Steckt ihr fest? Öffnet einen Tipp nach dem anderen.
 
 <details>
-<summary>Tipp 1: Seit wann?</summary>
+<summary>Tipp 1: War das schon immer so?</summary>
 
-Fragt nach den Retouren in der Romandie pro Monat im Jahr 2026. Wo ist der Sprung?
-
-</details>
-
-<details>
-<summary>Tipp 2: Was?</summary>
-
-Fragt, welche Produkte ab diesem Monat in der Romandie am häufigsten zurückkamen.
+Fragt nach den Retouren in der Romandie pro Monat, für 2025 und 2026. Wo ist der Sprung?
 
 </details>
 
 <details>
-<summary>Tipp 3: Warum?</summary>
+<summary>Tipp 2: Was steckt dahinter?</summary>
 
-Fragt nach den Retourengründen für dieses Produkt.
+Fragt, welche Produkte ab diesem Monat in der Romandie am häufigsten zurückkamen und welche Gründe angegeben wurden.
 
 </details>
 
 <details>
-<summary>Tipp 4: Und was sagen die Kunden?</summary>
+<summary>Tipp 3: Wo ist der Beweis?</summary>
 
-Fragt, was in den Bewertungen zu diesem Produkt steht. Genie kann auch Französisch.
+Fragt, was die Kunden in den Bewertungen zu diesem Produkt schreiben, mit Beispielen. Genie kann auch Französisch.
 
 </details>
 
-**Fall gelöst?** Dann gebt ihm einen Preis. Setzt das Produkt ein, das ihr gefunden habt:
+**Fertig?** Dann gebt dem Fall einen Preis. Setzt Produkt und Monat ein:
 
 ```text
-Wie viele Retouren gab es seit April 2026 in der ganzen Schweiz für das Produkt ________, und was kosteten uns Rückversand und Prüfung?
+Wie viele Retouren gab es seit ________ in der ganzen Schweiz für das Produkt ________, und was kosteten uns Rückversand und Prüfung?
 ```
 
 ---
@@ -237,6 +249,7 @@ Wie viele Retouren gab es seit April 2026 in der ganzen Schweiz für das Produkt
 ## Zum Schluss
 
 - Welcher Zahl hättet ihr geglaubt, wenn es die Tafel nicht gäbe?
+- Was habt ihr im Bericht gefunden, das die CEO in die Irre geführt hätte?
 - Wer schreibt bei euch im Unternehmen auf, was eine Spalte bedeutet?
 - Welche zwei Datenquellen habt ihr noch nie miteinander verbunden?
 
