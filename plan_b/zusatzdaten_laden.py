@@ -14,10 +14,11 @@ CATALOG = "gipfelwerk"
 TABLES = {
     "finanzen.kosten": (
         "Kosten pro Produktkategorie, eine Zeile pro Kategorie. Verbindung zur Tabelle verkaeufe über die Spalte "
-        "kategorie. Deckungsbeitrag = Summe von betr * (100 - kosten_prozent) / 100, ohne stornierte Bestellungen "
-        "(st = 9). Löhne, Mieten, Werbung und Retouren sind darin nicht abgezogen.",
+        "kategorie. Ist die Kategorie in verkaeufe leer, gilt die Zeile \"unbekannt\". Deckungsbeitrag = Summe von "
+        "betr * (100 - kosten_prozent) / 100, ohne stornierte Bestellungen (st = 9). Löhne, Mieten, Werbung und Retouren sind darin nicht abgezogen.",
         {
-            "kategorie": "Produktkategorie. Bestellungen ohne Kategorie gehören zur Zeile unbekannt.",
+            "kategorie": "Produktkategorie. Die Zeile \"unbekannt\" gilt für alle Bestellungen, bei denen die Kategorie "
+                         "in verkaeufe leer ist.",
             "kosten_prozent": "Anteil von betr in Prozent, der für Einkauf, MWST und Versand weggeht.",
             "kosten_pro_retoure": "Aufwand in CHF pro Retoure für Rückversand und Prüfung. Die Kategorie einer "
                                   "Retoure über bestell_id in der Tabelle verkaeufe nachschlagen.",

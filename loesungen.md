@@ -7,15 +7,27 @@ Zuerst selber versuchen, dann aufklappen. Eure Zahlen können leicht abweichen, 
 <details>
 <summary>Schritt 2 und 3: die zwei Zahlen</summary>
 
-| | Richtig (CHF) | Genies Antwort ohne Kontext, in unserem Test (CHF) |
+| | Richtig (CHF) |
+| --- | ---: |
+| A: Umsatz online 2026 | **1'989'354** |
+| B: Umsatz Kanton Zürich, 3. Quartal 2026 | **458'218** |
+
+Wir haben beide Fragen mehrmals gestellt, immer mit denselben Daten.
+
+**Ohne Kontext** kam in elf Versuchen nie die richtige Zahl als Antwort, und die Antworten waren nicht einmal gleich:
+
+| Frage | Genies Antwort (CHF) | Was passiert ist |
 | --- | ---: | --- |
-| A: Umsatz online 2026 | **1'989'354** | 1'590'659: der Umsatz der **Filialen** |
-| B: Umsatz Kanton Zürich, 3. Quartal 2026 | **458'218** | 128'846: nur «Zürich» und «Zurich», ohne «ZH» und «Zuerich» |
+| A | 1'590'659 | `kn = 1` für online gehalten. Das ist der Umsatz der **Filialen**. |
+| A | 1'605'713 | Auch die Filialen, und Retouren mit Stornierungen verwechselt. |
+| A | keine Zahl | Genie fragt zurück, welcher Code online bedeutet. Einmal nannte es die richtige Zahl als Möglichkeit: «Falls Kanal 2 online ist …» Das ist die ehrlichste Antwort. |
+| B | 128'846 | Nur «Zürich» und «Zurich», ohne «ZH» und «Zuerich». |
+| B | 91'771 | Nur «Zürich», und die stornierten Bestellungen sind noch dabei. |
+| B | 6'503 | Nur «Zürich», und den Status verkehrt herum verstanden: Das sind genau die **stornierten** Bestellungen. |
 
-- **Bei A hat Genie geraten:** Es hat `kn = 1` für online gehalten. Richtig ist 2.
-- **Bei B hat Genie Schreibweisen übersehen,** ausgerechnet das häufigste Kürzel «ZH».
+**Mit Kontext** waren acht von acht Antworten richtig, und Genie brauchte dafür meist weniger Zeit.
 
-Beide Antworten klangen sicher, ohne Hinweis auf die Unsicherheit. Bei euch kann eine andere falsche Zahl herauskommen, zum Beispiel 7'708'832 (alle Kanäle) oder 284'946 (nur «ZH»).
+Die falschen Zahlen klangen fast immer sicher. Geändert haben wir weder die KI noch die Daten, nur die Beschreibungen.
 
 </details>
 
@@ -24,7 +36,7 @@ Beide Antworten klangen sicher, ohne Hinweis auf die Unsicherheit. Bei euch kann
 
 Der Gewinn lässt sich nicht berechnen. Es gibt Umsätze und Kampagnenbudgets, aber keine Einkaufspreise, Löhne oder Mieten. In unserem Test hat Genie das gemerkt und gesagt, welche Kosten fehlen.
 
-Bei Frage A hat es nichts gesagt. Der Unterschied: Die Kosten **fehlen ganz**, das fällt auf. Die Spalte `kn` ist **da, aber nicht erklärt**, also rät Genie. Gefährlich ist nicht nur, was fehlt, sondern was niemand beschrieben hat.
+Bei Frage A hat es manchmal nachgefragt und manchmal einfach geraten. Der Unterschied: Die Kosten **fehlen ganz**, das fällt auf. Die Spalte `kn` ist **da, aber nicht erklärt**, also rät Genie oft. Gefährlich ist nicht nur, was fehlt, sondern was niemand beschrieben hat.
 
 </details>
 
@@ -44,7 +56,7 @@ Bei Frage A hat es nichts gesagt. Der Unterschied: Die Kosten **fehlen ganz**, d
 
 Velos bringen fast die Hälfte des Umsatzes, beim Deckungsbeitrag stehen sie nur auf Platz drei. Das sieht man erst, wenn man Verkäufe und Kosten verbindet.
 
-Der Gewinn ist das noch nicht: Löhne, Mieten, Werbung und Retouren sind nicht abgezogen. Kommt ihr auf 2'199'009 Franken, fehlen die Bestellungen ohne Kategorie.
+Der Gewinn ist das noch nicht: Löhne, Mieten, Werbung und Retouren sind nicht abgezogen. Kommt ihr auf 2'199'009 Franken, fehlen die Bestellungen ohne Kategorie. Das ist uns im Test auch passiert. Geholfen hat ein einziger Satz mehr in der Beschreibung: «Ist die Kategorie in verkaeufe leer, gilt die Zeile "unbekannt".»
 
 </details>
 
@@ -67,7 +79,7 @@ Das stand in Genies Bericht, als wir die Übung getestet haben:
 | Bestellungen ohne Kategorie: 0 % Retouren | Es sind 10 von 112, also 8.9 %. |
 | Die Grössentabelle ist wohl schuld | Eine Vermutung. Den Beleg liefern erst die Bewertungen. |
 
-Euer Bericht sieht vielleicht anders aus. Die drei Prüffragen bleiben dieselben.
+Wir haben die Frage danach noch dreimal gestellt und drei verschiedene Berichte bekommen: Einer nannte den Sprung im April, einer nur den Lumo, und einer sprach allgemein von Schuhen, ohne den Lumo zu erwähnen. Die drei Prüffragen bleiben dieselben.
 
 **Der Preis:** 298 Lumo-Retouren in der ganzen Schweiz seit April zu je 25 Franken sind **7'450 Franken** für Rückversand und Prüfung. Entgangene Verkäufe und verärgerte Kunden kommen dazu.
 
@@ -82,9 +94,9 @@ Euer Bericht sieht vielleicht anders aus. Die drei Prüffragen bleiben dieselben
 | --- | ---: | ---: |
 | Anzahl Kunden | 714 | 3'286 |
 | Support-Anfrage mit mehr als 72 Stunden Bearbeitungszeit | 54 % | 8 % |
-| Kein Kauf seit 1. Juni 2026 | 100 % | 14 % |
+| Kein Kauf seit 1. Juni 2026 | 100 % | 15 % |
 
-**44 aktive Kunden** zeigen beide Merkmale. Diese Liste könnte der Kundendienst am Montag durchtelefonieren.
+**46 aktive Kunden** zeigen beide Merkmale. Stornierte Bestellungen zählen dabei nicht als Kauf. Wer sie mitzählt, kommt auf 44. Diese Liste könnte der Kundendienst am Montag durchtelefonieren.
 
 Genie beschreibt ein Muster aus der Vergangenheit. Eine Prognose wäre ein eigenes Modell, das man trainiert und prüft. Und ein Muster ist noch keine Ursache: Um das zu prüfen, könnte man zum Beispiel nur für einen Teil der Kunden die Wartezeit verkürzen und vergleichen.
 
@@ -105,6 +117,8 @@ Zur Kontrolle: Im Jahr 2026 (Januar bis November) gab es in der Romandie **392 R
 - **Meiste Klicks:** Winter-Challenge (196'369)
 - **Höchster Umsatz:** Frühlingswandern (108'354 Franken)
 - **Am meisten Umsatz pro Franken Budget:** Black Friday 2026 (9.0)
+
+In unserem Test hat Genie den Umsatz pro Franken genommen, ohne dass wir das verlangt haben.
 
 Die Winter-Challenge hat am meisten Klicks und gleichzeitig am wenigsten Ertrag: 21'000 Franken Umsatz bei 35'000 Franken Budget, also 0.6 pro Franken.
 
@@ -140,9 +154,11 @@ Sicher ist der Tipp erst nach einem Versuch: Man zeigt den Hinweis einem Teil de
 | Schneeschuhe | 462 |
 | Occasion | 286 |
 
-Der Wunsch verteilt sich auf 17 Schreibweisen in drei Sprachen, darum fällt er zuerst nicht auf. Gipfelwerk könnte also nicht nur Produkte verkaufen, sondern auch vermieten.
+Der Wunsch verteilt sich auf 17 Schreibweisen in drei Sprachen, darum steht kein einzelner Begriff ganz oben. Gipfelwerk könnte also nicht nur Produkte verkaufen, sondern auch vermieten.
 
 Die Daten sagen nicht, wie viel jemand fürs Mieten bezahlen würde und ob es dieselbe Person mehrmals versucht hat. Eure Zahlen können abweichen, weil Genie die Themen selbst bildet.
+
+**Nachzählen lohnt sich:** In unserem Test stimmte Genies Tabelle, der Text darunter aber nicht. Dort stand, 1'678 Suchen oder 82 % betreffen das Mieten. Richtig sind 1'295, also 63 %.
 
 </details>
 

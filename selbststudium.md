@@ -55,13 +55,13 @@ Passt danach **eine** Sache an, in euren eigenen Worten. Zum Beispiel: «Färbe 
 Welche Marketing-Kampagne war die erfolgreichste?
 ```
 
-Fragt danach ein zweites Mal, aber genauer:
+Schaut nach, woran Genie den Erfolg gemessen hat. Fragt danach mit einem anderen Massstab:
 
 ```text
-Wie viel zugeordneten Umsatz brachte jede Kampagne pro Franken Budget? Sortiere vom höchsten zum tiefsten Wert.
+Welche Kampagne hatte am meisten Klicks, und wie viel zugeordneten Umsatz brachte sie pro Franken Budget?
 ```
 
-**Überlegt euch:** Was hat Genie bei der ersten Frage unter «erfolgreich» verstanden? Was versteht ihr darunter?
+**Überlegt euch:** Welche Kampagne hätte gewonnen, wenn euer Marketing nur Klicks zählt? Was versteht ihr unter «erfolgreich»?
 
 ---
 
@@ -137,6 +137,7 @@ Fasse alle Suchbegriffe ohne Treffer nach ihrer Bedeutung zusammen, über alle d
 **Überlegt euch:**
 - Wie verändert sich die Rangliste, wenn man nach Bedeutung zählt?
 - Welches neue Angebot steckt darin?
+- Stimmen die Zahlen in Genies Text mit seiner eigenen Tabelle überein? Zählt nach.
 - Was verraten diese Daten nicht?
 
 ---

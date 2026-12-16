@@ -96,7 +96,9 @@ Wie viel Umsatz machte der Kanton Zürich im 3. Quartal 2026, ohne stornierte Be
 | A | | |
 | B | | |
 
-Schreibt beide Zahlen an die Tafel.
+Fragt Genie zurück, statt eine Zahl zu nennen? Dann schreibt «fragt nach» auf, **antwortet nicht** und macht mit der nächsten Frage weiter.
+
+Schreibt beide Ergebnisse an die Tafel und vergleicht sie mit den anderen Teams. Haben alle dieselbe Zahl?
 
 ---
 
@@ -141,6 +143,8 @@ Tabelle kampagnen: Marketing-Kampagnen mit Budget, Klicks und zugeordnetem Umsat
 Zeige mir am Schluss die gespeicherten Beschreibungen der Tabelle verkaeufe.
 ```
 
+   Klappt es nicht, nehmt Notebook 2 aus [Plan B](plan_b/README.md).
+
 3. Öffnet euren Genie Agent wieder, startet auch dort einen **neuen Chat** und stellt Frage A und Frage B nochmals.
 4. Schreibt die neuen Zahlen neben die alten an die Tafel.
 
@@ -154,7 +158,7 @@ Zeige mir am Schluss die gespeicherten Beschreibungen der Tabelle verkaeufe.
 Wie viel Gewinn haben wir 2026 gemacht?
 ```
 
-Merkt Genie, dass etwas fehlt? Und warum hat es bei Frage A im ersten Versuch **nicht** gesagt, dass es die Spalte `kn` nicht versteht?
+Merkt Genie, dass etwas fehlt? Und wie war es bei Frage A im ersten Versuch: Hat Genie gesagt, dass es die Spalte `kn` nicht versteht, oder hat es einfach geraten?
 
 ---
 
@@ -178,13 +182,15 @@ Lies die Datei mit pandas.read_csv und speichere sie mit spark.createDataFrame(.
 
 Speichere danach genau diese Beschreibungen als Kommentare in Unity Catalog:
 
-Tabelle kosten: Kosten pro Produktkategorie, eine Zeile pro Kategorie. Verbindung zur Tabelle verkaeufe über die Spalte kategorie. Deckungsbeitrag = Summe von betr * (100 - kosten_prozent) / 100, ohne stornierte Bestellungen (st = 9). Löhne, Mieten, Werbung und Retouren sind darin nicht abgezogen.
-- kategorie: Produktkategorie. Bestellungen ohne Kategorie gehören zur Zeile "unbekannt".
+Tabelle kosten: Kosten pro Produktkategorie, eine Zeile pro Kategorie. Verbindung zur Tabelle verkaeufe über die Spalte kategorie. Ist die Kategorie in verkaeufe leer, gilt die Zeile "unbekannt". Deckungsbeitrag = Summe von betr * (100 - kosten_prozent) / 100, ohne stornierte Bestellungen (st = 9). Löhne, Mieten, Werbung und Retouren sind darin nicht abgezogen.
+- kategorie: Produktkategorie. Die Zeile "unbekannt" gilt für alle Bestellungen, bei denen die Kategorie in verkaeufe leer ist.
 - kosten_prozent: Anteil von betr in Prozent, der für Einkauf, MWST und Versand weggeht.
 - kosten_pro_retoure: Aufwand in CHF pro Retoure für Rückversand und Prüfung. Die Kategorie einer Retoure über bestell_id in der Tabelle verkaeufe nachschlagen.
 
 Zeige mir am Schluss die Tabelle kosten.
 ```
+
+   Klappt es nicht, nehmt Notebook 3 aus [Plan B](plan_b/README.md).
 
 2. Öffnet euren Genie Agent, klickt auf **Configure**, dann auf **Data** und fügt mit **Add** die Tabelle `kosten` aus der Abteilung `finanzen` hinzu.
 3. Überlegt zuerst selbst: Womit verdient Gipfelwerk am meisten? Startet dann einen **neuen Chat** und fragt:
