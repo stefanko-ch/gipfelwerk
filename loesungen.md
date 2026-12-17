@@ -172,3 +172,52 @@ Die Daten sagen nicht, wie viel jemand fürs Mieten bezahlen würde und ob es di
 Das sind Beispiele. Eure Idee darf ganz anders sein.
 
 </details>
+
+## Bonus
+
+<details>
+<summary>Bonus 1: Ist das Marketing schuld?</summary>
+
+Am 1. April 2026 startete die Kampagne «Trailrunning mit Lumo». Sie kostete 28'000 Franken und brachte 100'171 Franken zugeordneten Umsatz. Für das Marketing ist das ein Erfolg.
+
+| Zeitraum 2026 | Retouren des Lumo |
+| --- | ---: |
+| Vor der Kampagne (Januar bis März) | 11 |
+| Während der Kampagne (April und Mai) | 65 |
+| Nach der Kampagne (Juni bis November) | **233** |
+
+Wäre die Kampagne der Grund, müssten die Retouren ab Juni zurückgehen. Sie bleiben aber hoch, mit 45 im November. Die Kampagne hat den Schuh höchstens bekannter gemacht. Zurück kommt er, weil er zu klein ausfällt.
+
+In unserem Test titelte Genie trotzdem einmal: «Marketing-Kampagne löste Retourenwelle … aus». Dass zwei Dinge gleichzeitig passieren, ist ein Hinweis, aber kein Beweis.
+
+Was sich nicht sagen lässt: ob die Retouren im Kampagnenumsatz schon abgezogen sind. Das steht in keiner Beschreibung.
+
+</details>
+
+<details>
+<summary>Bonus 2: Wer bezahlt die Retouren?</summary>
+
+Es zählen nur Retouren mit dem Grund «Grösse/Passform», und nur in Quartalen mit mehr als 50 davon (§ 5).
+
+| Quartal 2026 | Retouren | Zu 20 Franken | Antrag bis (§ 6) | Am 18. Dezember |
+| --- | ---: | ---: | --- | --- |
+| 1. Quartal | 2 | 0 | | Schwelle nicht erreicht |
+| 2. Quartal | 91 | 1'820 | 30. Juli 2026 | verfallen |
+| 3. Quartal | 84 | 1'680 | 30. Oktober 2026 | verfallen |
+| 4. Quartal (bis November) | 81 | **1'620** | **30. Januar 2027** | noch möglich |
+
+**3'500 Franken sind verloren**, weil niemand den Vertrag und die Retouren gleichzeitig angeschaut hat. Im Dezember können noch Retouren dazukommen, diese Daten haben wir nicht.
+
+**Der Haken ist § 7:** Der Lieferant zahlt nicht, wenn Gipfelwerk die Grössentabelle nicht in allen Sprachen richtig veröffentlicht hat. Und dafür spricht viel:
+
+- 250 der 256 Retouren kommen aus der Romandie.
+- In den Bewertungen steht: «Le guide des tailles est faux, une pointure de moins.»
+
+Wahrscheinlich ist also die französische Tabelle falsch. Wer sie verschuldet hat, sagen die Daten nicht: Hat Gipfelwerk sie falsch veröffentlicht, gibt es kein Geld. Hat der Lieferant sie schon falsch geliefert, sieht es anders aus. Das muss jemand nachschauen, bevor der Antrag rausgeht.
+
+**Das lief in unseren Tests schief:**
+
+- Einmal schrieb Genie zu § 7 zuerst «hier nicht relevant». Auf die zweite Frage hin war derselbe Paragraf plötzlich ein sehr gutes Argument für den Lieferanten. Fragt darum immer auch nach der Gegenseite.
+- Einmal stand als Frist der 30. Dezember 2026 statt der 30. Januar 2027. Alle Beträge stimmten, nur dieses Datum nicht.
+
+</details>

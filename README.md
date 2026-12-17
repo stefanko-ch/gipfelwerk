@@ -250,6 +250,8 @@ Fragt, was die Kunden in den Bewertungen zu diesem Produkt schreiben, mit Beispi
 Wie viele Retouren gab es seit ________ in der ganzen Schweiz für das Produkt ________, und was kosteten uns Rückversand und Prüfung?
 ```
 
+Immer noch Zeit? Dann weiter zum [Bonus für Schnelle](bonus.md).
+
 ---
 
 ## Zum Schluss
@@ -260,5 +262,7 @@ Wie viele Retouren gab es seit ________ in der ganzen Schweiz für das Produkt _
 - Welche zwei Datenquellen habt ihr noch nie miteinander verbunden?
 
 ## Weitermachen
+
+Schon fertig und noch Zeit? Im [Bonus für Schnelle](bonus.md) geht der Fall Lumo weiter: Ist das Marketing schuld, und wer bezahlt die Retouren?
 
 Für zu Hause gibt es [sechs weitere Aufgaben](selbststudium.md): abgewanderte Kunden, ein Dashboard für die CEO, Kampagnen, Schuhgrössen, die Suche im Shop und eure eigene Idee.
