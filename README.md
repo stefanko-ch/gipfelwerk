@@ -79,6 +79,10 @@ Die Daten liegen wie in einer echten Firma bei verschiedenen Abteilungen. Schaut
 
 <img src="assets/catalog_menue.png" alt="Das Menü links in Databricks, mit dem Eintrag Catalog" width="300">
 
+So sieht es aus, wenn ihr die Abteilung `kundendienst` aufklappt:
+
+<img src="assets/catalog_gipfelwerk.png" alt="Der Katalog gipfelwerk mit den Abteilungen kundendienst, marketing und verkauf; unter kundendienst die Tabellen bewertungen und retouren_tickets" width="450">
+
 Klappt es nicht, schreibt an Genie: «Es hat nicht funktioniert, bitte prüfe den Fehler und versuche es nochmals.» Hilft auch das nicht, nehmt [Plan B](plan_b/README.md).
 
 ---
