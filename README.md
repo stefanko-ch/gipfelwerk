@@ -80,7 +80,10 @@ Klappt es nicht, schreibt an Genie: «Es hat nicht funktioniert, bitte prüfe de
 
 ## Schritt 2: Fragen ohne Kontext
 
-1. Klickt links im Menü auf **Genie Agents**, dann oben rechts auf **New**.
+1. Klickt links im Menü auf **Genie Agents** (roter Pfeil im Bild), dann oben rechts auf **New**.
+
+   <img src="assets/genie_agents_menue.png" alt="Das Menü links in Databricks, mit dem Eintrag Genie Agents im Bereich Analytics" width="300">
+
 2. Öffnet den Katalog `gipfelwerk` und wählt alle fünf Tabellen aus den drei Abteilungen `verkauf`, `kundendienst` und `marketing`. Klickt dann auf **Create**.
 3. Genie schlägt euch Beschreibungen und Beispiele vor. **Nehmt nichts davon an.** Das ist wichtig für das Experiment.
 4. Stellt diese zwei Fragen und schreibt die Antworten auf:
