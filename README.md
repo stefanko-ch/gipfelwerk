@@ -75,7 +75,9 @@ Zeige mir am Schluss nur eine Übersicht: Tabellenname und Anzahl Zeilen.
 | kundendienst | bewertungen | 3'485 |
 | marketing | kampagnen | 11 |
 
-Die Daten liegen wie in einer echten Firma bei verschiedenen Abteilungen.
+Die Daten liegen wie in einer echten Firma bei verschiedenen Abteilungen. Schaut sie euch an: Klickt links im Menü auf **Catalog** (roter Pfeil im Bild) und öffnet den Katalog `gipfelwerk`, dann die Abteilungen und ihre Tabellen.
+
+<img src="assets/catalog_menue.png" alt="Das Menü links in Databricks, mit dem Eintrag Catalog" width="300">
 
 Klappt es nicht, schreibt an Genie: «Es hat nicht funktioniert, bitte prüfe den Fehler und versuche es nochmals.» Hilft auch das nicht, nehmt [Plan B](plan_b/README.md).
 
