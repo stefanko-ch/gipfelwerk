@@ -97,7 +97,10 @@ Klappt es nicht, schreibt an Genie: «Es hat nicht funktioniert, bitte prüfe de
 
    <img src="assets/genie_agents_create_manually.png" alt="Das Menü des Knopfs New mit den Einträgen Create with Genie Code und Create manually; der Pfeil zeigt auf Create manually" width="350">
 
-2. Öffnet den Katalog `gipfelwerk` und wählt alle fünf Tabellen aus den drei Abteilungen `verkauf`, `kundendienst` und `marketing`. Klickt dann auf **Create**.
+2. Öffnet den Katalog `gipfelwerk` und wählt alle fünf Tabellen aus den drei Abteilungen `verkauf`, `kundendienst` und `marketing`. Unten bei **Selected** seht ihr, was schon ausgewählt ist. Klickt dann auf **Create manually**.
+
+   <img src="assets/genie_agents_tabellen.png" alt="Das Fenster Connect your data: im Katalog gipfelwerk die Abteilung verkauf mit den Tabellen kunden und verkaeufe, unten die ausgewählten Tabellen und der Knopf Create manually" width="450">
+
 3. Genie schlägt euch Beschreibungen und Beispiele vor. **Nehmt nichts davon an.** Das ist wichtig für das Experiment.
 4. Stellt diese zwei Fragen und schreibt die Antworten auf:
 
