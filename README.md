@@ -30,6 +30,9 @@ Ladet keine Daten aus eurem Unternehmen hoch. Das Konto ist nur zum Üben da.
    <img src="assets/genie_code_fenster.png" alt="Das Fenster von Genie Code am rechten Rand, mit dem Textfeld unten und dem Plus für einen neuen Chat oben" width="300">
 
 3. Fragt Genie nach einer Erlaubnis, klickt auf **Allow**. Lasst den Browser-Tab offen, bis Genie fertig ist.
+4. Am Schluss zeigt Genie Code unten das neue Notebook `gipfelwerk_laden`. Klickt auf **Accept all**.
+
+   <img src="assets/genie_code_accept.png" alt="Unten im Fenster von Genie Code: 1 asset, das Notebook gipfelwerk_laden, daneben die Knöpfe Reject all und Accept all" width="300">
 
 **Prompt 1**
 
