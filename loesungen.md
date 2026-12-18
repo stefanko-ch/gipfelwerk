@@ -75,101 +75,13 @@ Das stand in Genies Bericht, als wir die Übung getestet haben:
 | Im Bericht | In den Daten |
 | --- | --- |
 | Retourenquote Romandie 9.4 %, übrige Schweiz 5.3 % | Der Durchschnitt über zwei Jahre. Vor April 2026 waren beide fast gleich (5.6 und 5.5 %), seither sind es 14.9 gegen 4.8 %. Den Sprung hat der Bericht nicht erwähnt. |
-| 16.2 % der Schuhe kommen als Lumo zurück | Geteilt durch **alle** verkauften Schuhe, nicht durch die verkauften Lumos. Wie schlimm es wirklich ist, zeigt Aufgabe 4 im Selbststudium. |
+| 16.2 % der Schuhe kommen als Lumo zurück | Geteilt durch **alle** verkauften Schuhe, nicht durch die verkauften Lumos. Wie schlimm es wirklich ist, zeigt [Bonus 6](README.md#bonus-6-welche-grösse-sollen-wir-empfehlen). |
 | Bestellungen ohne Kategorie: 0 % Retouren | Es sind 10 von 112, also 8.9 %. |
 | Die Grössentabelle ist wohl schuld | Eine Vermutung. Den Beleg liefern erst die Bewertungen. |
 
 Wir haben die Frage danach noch dreimal gestellt und drei verschiedene Berichte bekommen: Einer nannte den Sprung im April, einer nur den Lumo, und einer sprach allgemein von Schuhen, ohne den Lumo zu erwähnen. Die drei Prüffragen bleiben dieselben.
 
 **Der Preis:** 298 Lumo-Retouren in der ganzen Schweiz seit April zu je 25 Franken sind **7'450 Franken** für Rückversand und Prüfung. Entgangene Verkäufe und verärgerte Kunden kommen dazu.
-
-</details>
-
-## Selbststudium
-
-<details>
-<summary>Aufgabe 1: Wer springt als Nächstes ab?</summary>
-
-| | Abgewandert | Aktiv |
-| --- | ---: | ---: |
-| Anzahl Kunden | 714 | 3'286 |
-| Support-Anfrage mit mehr als 72 Stunden Bearbeitungszeit | 54 % | 8 % |
-| Kein Kauf seit 1. Juni 2026 | 100 % | 15 % |
-
-**46 aktive Kunden** zeigen beide Merkmale. Stornierte Bestellungen zählen dabei nicht als Kauf. Wer sie mitzählt, kommt auf 44. Diese Liste könnte der Kundendienst am Montag durchtelefonieren.
-
-Genie beschreibt ein Muster aus der Vergangenheit. Eine Prognose wäre ein eigenes Modell, das man trainiert und prüft. Und ein Muster ist noch keine Ursache: Um das zu prüfen, könnte man zum Beispiel nur für einen Teil der Kunden die Wartezeit verkürzen und vergleichen.
-
-</details>
-
-<details>
-<summary>Aufgabe 2: Dashboard</summary>
-
-Zur Kontrolle: Im Jahr 2026 (Januar bis November) gab es in der Romandie **392 Retouren**, der höchste Monat ist der Oktober mit 57. Stimmt eure grosse Zahl nicht, sind vielleicht Support-Anfragen mitgezählt, oder «Genève» fehlt.
-
-</details>
-
-<details>
-<summary>Aufgabe 3: Kampagnen</summary>
-
-«Erfolgreich» kann vieles heissen:
-
-- **Meiste Klicks:** Winter-Challenge (196'369)
-- **Höchster Umsatz:** Frühlingswandern (108'354 Franken)
-- **Am meisten Umsatz pro Franken Budget:** Black Friday 2026 (9.0)
-
-In unserem Test hat Genie den Umsatz pro Franken genommen, ohne dass wir das verlangt haben.
-
-Die Winter-Challenge hat am meisten Klicks und gleichzeitig am wenigsten Ertrag: 21'000 Franken Umsatz bei 35'000 Franken Budget, also 0.6 pro Franken.
-
-</details>
-
-<details>
-<summary>Aufgabe 4: Schuhgrössen</summary>
-
-| Trailschuh Lumo | Bestellungen | Davon zurück |
-| --- | ---: | ---: |
-| Übliche Grösse bestellt | 503 | 277 (**55 %**) |
-| Eine Nummer grösser bestellt | 564 | 17 (**3 %**) |
-
-Der Satz für den Shop: «Fällt klein aus, bestelle eine Nummer grösser.» Bei den anderen Modellen kommen in der üblichen Grösse nur 5 bis 7 % zurück, dort gilt der Tipp nicht.
-
-In der Romandie kamen seit April 279 von 774 bestellten Lumos zurück, das sind **36 %**. In der übrigen Schweiz waren es 15 von 293, also 5 %.
-
-Sicher ist der Tipp erst nach einem Versuch: Man zeigt den Hinweis einem Teil der Kunden und vergleicht die Retouren.
-
-</details>
-
-<details>
-<summary>Aufgabe 5: Suche im Shop</summary>
-
-2'043 von 8'432 Suchen (24 %) fanden nichts.
-
-- **Nach Wortlaut** liegt «schneeschuhe» vorne, mit 325 Suchen.
-- **Nach Bedeutung** gewinnt das Mieten:
-
-| Thema | Suchen ohne Treffer |
-| --- | ---: |
-| Mieten (Ski 529, Velo 383, Camping 383) | **1'295** |
-| Schneeschuhe | 462 |
-| Occasion | 286 |
-
-Der Wunsch verteilt sich auf 17 Schreibweisen in drei Sprachen, darum steht kein einzelner Begriff ganz oben. Gipfelwerk könnte also nicht nur Produkte verkaufen, sondern auch vermieten.
-
-Die Daten sagen nicht, wie viel jemand fürs Mieten bezahlen würde und ob es dieselbe Person mehrmals versucht hat. Eure Zahlen können abweichen, weil Genie die Themen selbst bildet.
-
-**Nachzählen lohnt sich:** In unserem Test stimmte Genies Tabelle, der Text darunter aber nicht. Dort stand, 1'678 Suchen oder 82 % betreffen das Mieten. Richtig sind 1'295, also 63 %.
-
-</details>
-
-<details>
-<summary>Aufgabe 6: Ideen für Gipfelwerk</summary>
-
-- **Verbessern:** Grössentabelle des Lumo korrigieren und im Shop darauf hinweisen
-- **Anreichern:** Im Shop die passende Grösse empfehlen, gestützt auf Retouren und frühere Käufe
-- **Neu erfinden:** Ski, Velos und Zelte vermieten, oder die Grössenberatung als Service für andere Händler anbieten
-
-Das sind Beispiele. Eure Idee darf ganz anders sein.
 
 </details>
 
@@ -219,5 +131,91 @@ Wahrscheinlich ist also die französische Tabelle falsch. Wer sie verschuldet ha
 
 - Einmal schrieb Genie zu § 7 zuerst «hier nicht relevant». Auf die zweite Frage hin war derselbe Paragraf plötzlich ein sehr gutes Argument für den Lieferanten. Fragt darum immer auch nach der Gegenseite.
 - Einmal stand als Frist der 30. Dezember 2026 statt der 30. Januar 2027. Alle Beträge stimmten, nur dieses Datum nicht.
+
+</details>
+
+<details>
+<summary>Bonus 3: Wer springt als Nächstes ab?</summary>
+
+| | Abgewandert | Aktiv |
+| --- | ---: | ---: |
+| Anzahl Kunden | 714 | 3'286 |
+| Support-Anfrage mit mehr als 72 Stunden Bearbeitungszeit | 54 % | 8 % |
+| Kein Kauf seit 1. Juni 2026 | 100 % | 15 % |
+
+**46 aktive Kunden** zeigen beide Merkmale. Stornierte Bestellungen zählen dabei nicht als Kauf. Wer sie mitzählt, kommt auf 44. Diese Liste könnte der Kundendienst am Montag durchtelefonieren.
+
+Genie beschreibt ein Muster aus der Vergangenheit. Eine Prognose wäre ein eigenes Modell, das man trainiert und prüft. Und ein Muster ist noch keine Ursache: Um das zu prüfen, könnte man zum Beispiel nur für einen Teil der Kunden die Wartezeit verkürzen und vergleichen.
+
+</details>
+
+<details>
+<summary>Bonus 4: Dashboard</summary>
+
+Zur Kontrolle: Im Jahr 2026 (Januar bis November) gab es in der Romandie **392 Retouren**, der höchste Monat ist der Oktober mit 57. Stimmt eure grosse Zahl nicht, sind vielleicht Support-Anfragen mitgezählt, oder «Genève» fehlt.
+
+</details>
+
+<details>
+<summary>Bonus 5: Kampagnen</summary>
+
+«Erfolgreich» kann vieles heissen:
+
+- **Meiste Klicks:** Winter-Challenge (196'369)
+- **Höchster Umsatz:** Frühlingswandern (108'354 Franken)
+- **Am meisten Umsatz pro Franken Budget:** Black Friday 2026 (9.0)
+
+In unserem Test hat Genie den Umsatz pro Franken genommen, ohne dass wir das verlangt haben.
+
+Die Winter-Challenge hat am meisten Klicks und gleichzeitig am wenigsten Ertrag: 21'000 Franken Umsatz bei 35'000 Franken Budget, also 0.6 pro Franken.
+
+</details>
+
+<details>
+<summary>Bonus 6: Schuhgrössen</summary>
+
+| Trailschuh Lumo | Bestellungen | Davon zurück |
+| --- | ---: | ---: |
+| Übliche Grösse bestellt | 503 | 277 (**55 %**) |
+| Eine Nummer grösser bestellt | 564 | 17 (**3 %**) |
+
+Der Satz für den Shop: «Fällt klein aus, bestelle eine Nummer grösser.» Bei den anderen Modellen kommen in der üblichen Grösse nur 5 bis 7 % zurück, dort gilt der Tipp nicht.
+
+In der Romandie kamen seit April 279 von 774 bestellten Lumos zurück, das sind **36 %**. In der übrigen Schweiz waren es 15 von 293, also 5 %.
+
+Sicher ist der Tipp erst nach einem Versuch: Man zeigt den Hinweis einem Teil der Kunden und vergleicht die Retouren.
+
+</details>
+
+<details>
+<summary>Bonus 7: Suche im Shop</summary>
+
+2'043 von 8'432 Suchen (24 %) fanden nichts.
+
+- **Nach Wortlaut** liegt «schneeschuhe» vorne, mit 325 Suchen.
+- **Nach Bedeutung** gewinnt das Mieten:
+
+| Thema | Suchen ohne Treffer |
+| --- | ---: |
+| Mieten (Ski 529, Velo 383, Camping 383) | **1'295** |
+| Schneeschuhe | 462 |
+| Occasion | 286 |
+
+Der Wunsch verteilt sich auf 17 Schreibweisen in drei Sprachen, darum steht kein einzelner Begriff ganz oben. Gipfelwerk könnte also nicht nur Produkte verkaufen, sondern auch vermieten.
+
+Die Daten sagen nicht, wie viel jemand fürs Mieten bezahlen würde und ob es dieselbe Person mehrmals versucht hat. Eure Zahlen können abweichen, weil Genie die Themen selbst bildet.
+
+**Nachzählen lohnt sich:** In unserem Test stimmte Genies Tabelle, der Text darunter aber nicht. Dort stand, 1'678 Suchen oder 82 % betreffen das Mieten. Richtig sind 1'295, also 63 %.
+
+</details>
+
+<details>
+<summary>Bonus 8: Ideen für Gipfelwerk</summary>
+
+- **Verbessern:** Grössentabelle des Lumo korrigieren und im Shop darauf hinweisen
+- **Anreichern:** Im Shop die passende Grösse empfehlen, gestützt auf Retouren und frühere Käufe
+- **Neu erfinden:** Ski, Velos und Zelte vermieten, oder die Grössenberatung als Service für andere Händler anbieten
+
+Das sind Beispiele. Eure Idee darf ganz anders sein.
 
 </details>

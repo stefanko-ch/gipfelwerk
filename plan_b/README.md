@@ -4,7 +4,7 @@ Nur nötig, wenn ein Prompt in Genie Code nicht klappt. Es gibt drei Notebooks:
 
 - **Notebook 1** macht dasselbe wie Prompt 1 (Schritt 1).
 - **Notebook 2** macht dasselbe wie Prompt 2 (Schritt 3): Es setzt die Beschreibungen. Stellt **vorher** die Fragen A und B aus Schritt 2, sonst fehlt euch der Vergleich.
-- **Notebook 3** lädt die Zusatzdaten samt Beschreibungen: Kosten (Schritt 5), Schuhgrössen und Suchanfragen (Selbststudium).
+- **Notebook 3** lädt die Zusatzdaten samt Beschreibungen: Kosten (Schritt 5), Schuhgrössen und Suchanfragen (Bonus 6 und 7).
 
 So geht es:
 
@@ -36,4 +36,4 @@ Am Schluss erscheint eine Übersicht der Tabellen. So geht es weiter:
 
 - **Nach Notebook 1:** Vergleicht die Zeilen mit der Kontrolle in [Schritt 1](../README.md#schritt-1-daten-laden).
 - **Nach Notebook 2:** Macht in [Schritt 3](../README.md#schritt-3-fragen-mit-kontext) bei Punkt 3 weiter, mit einem neuen Chat im Genie Agent.
-- **Nach Notebook 3:** Fügt die neuen Tabellen eurem Genie Agent hinzu: **Configure**, **Data**, **Add**. Im Kurs braucht ihr nur `kosten`, die anderen beiden sind für das Selbststudium.
+- **Nach Notebook 3:** Fügt die neuen Tabellen eurem Genie Agent hinzu: **Configure**, **Data**, **Add**. Im Kurs braucht ihr nur `kosten`, die anderen beiden sind für Bonus 6 und 7.

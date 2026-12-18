@@ -259,7 +259,7 @@ Fragt, was die Kunden in den Bewertungen zu diesem Produkt schreiben, mit Beispi
 Wie viele Retouren gab es seit ________ in der ganzen Schweiz für das Produkt ________, und was kosteten uns Rückversand und Prüfung?
 ```
 
-Immer noch Zeit? Dann weiter zum [Bonus für Schnelle](bonus.md).
+Immer noch Zeit? Dann weiter zum [Bonus](#bonus).
 
 ---
 
@@ -270,8 +270,258 @@ Immer noch Zeit? Dann weiter zum [Bonus für Schnelle](bonus.md).
 - Wer schreibt bei euch im Unternehmen auf, was eine Spalte bedeutet?
 - Welche zwei Datenquellen habt ihr noch nie miteinander verbunden?
 
-## Weitermachen
+## Bonus
 
-Schon fertig und noch Zeit? Im [Bonus für Schnelle](bonus.md) geht der Fall Lumo weiter: Ist das Marketing schuld, und wer bezahlt die Retouren?
+Fertig mit Schritt 6 und noch Zeit? Hier geht es weiter, im Kurs oder zu Hause. Ihr braucht euren Genie Agent mit den Beschreibungen aus Schritt 3. Beginnt mit der Aufgabe, die euch am meisten reizt. Für Bonus 6 und 7 ladet ihr zuerst neue Daten.
 
-Für zu Hause gibt es [sechs weitere Aufgaben](selbststudium.md): abgewanderte Kunden, ein Dashboard für die CEO, Kampagnen, Schuhgrössen, die Suche im Shop und eure eigene Idee.
+1. [Ist das Marketing schuld?](#bonus-1-ist-das-marketing-schuld)
+2. [Wer bezahlt die Retouren?](#bonus-2-wer-bezahlt-die-retouren)
+3. [Wer springt als Nächstes ab?](#bonus-3-wer-springt-als-nächstes-ab)
+4. [Ein Dashboard für die CEO](#bonus-4-ein-dashboard-für-die-ceo)
+5. [Welche Kampagne war die beste?](#bonus-5-welche-kampagne-war-die-beste)
+6. [Welche Grösse sollen wir empfehlen?](#bonus-6-welche-grösse-sollen-wir-empfehlen)
+7. [Was suchen Kunden, das wir nicht haben?](#bonus-7-was-suchen-kunden-das-wir-nicht-haben)
+8. [Eure Idee](#bonus-8-eure-idee)
+
+Vergleicht am Schluss mit den [Lösungen](loesungen.md#bonus).
+
+---
+
+### Bonus 1: Ist das Marketing schuld?
+
+Ihr wisst, dass der Trailschuh Lumo seit April 2026 so oft zurückkommt. Aber warum gerade seit April? Startet in eurem Genie Agent einen **neuen Chat** und fragt:
+
+```text
+Seit April 2026 kommt der Trailschuh Lumo viel häufiger zurück. Was ist zu dieser Zeit sonst noch passiert? Suche auch in den Tabellen der anderen Abteilungen.
+```
+
+Genie findet etwas und hat womöglich schnell einen Schuldigen. Prüft das im gleichen Chat nach:
+
+```text
+Wie viele Retouren des Trailschuhs Lumo gab es in jedem Monat des Jahres 2026? Und wie viele davon fielen in die Zeit der Kampagne, wie viele kamen nach ihrem Ende?
+```
+
+**Überlegt euch:**
+- Was müsste ab Juni passieren, wenn die Kampagne der Grund wäre?
+- Das Marketing meldet einen Erfolg. Was würde der Kundendienst dazu sagen?
+- Zwei Dinge passieren gleichzeitig. Wann ist das eine der Grund für das andere?
+
+---
+
+### Bonus 2: Wer bezahlt die Retouren?
+
+In der Einkaufsabteilung liegt der [Liefervertrag für den Lumo](dokumente/lieferantenvertrag_lumo.pdf), eine Seite als PDF. Muss der Lieferant vielleicht mitbezahlen?
+
+Der Vertrag kennt die Regeln, aber keine Zahlen. Eure Tabellen kennen die Zahlen, aber keine Regeln. Ihr braucht beides zusammen.
+
+1. Öffnet den Vertrag und lest ihn durch. Das dauert zwei Minuten.
+2. Startet im Genie Agent einen **neuen Chat** und fügt diese Frage ein. Schickt sie **noch nicht** ab:
+
+```text
+Heute ist der 18. Dezember 2026. Muss unser Lieferant laut Vertrag für Retouren des Trailschuhs Lumo bezahlen? Rechne pro Quartal aus, wie viel Geld uns zusteht und ob wir es noch verlangen können. Nenne zu jeder Regel den Paragrafen. Das ist der Vertrag:
+```
+
+3. Markiert im PDF den ganzen Text, kopiert ihn und fügt ihn direkt hinter der Frage ein. Schickt jetzt alles zusammen ab.
+4. Vergleicht die Antwort mit dem PDF: Stimmen Betrag, Schwelle und **Frist**? Was sagt Genie zu § 7?
+5. Wechselt dann die Seite und fragt im gleichen Chat:
+
+```text
+Wie könnte der Lieferant die Zahlung ablehnen? Suche in unseren Daten nach Hinweisen, die für ihn sprechen.
+```
+
+<details>
+<summary>Das Kopieren aus dem PDF klappt nicht? Hier ist der Vertragstext.</summary>
+
+```text
+Liefervertrag Trailschuh Lumo
+Vertrag Nr. GW-2025-017, gültig ab 1. Januar 2025, mit Änderungen vom 1. März 2026
+Übungsdokument: Firmen, Vertrag und Zahlen sind erfunden.
+Händler: Gipfelwerk AG, Schweiz
+Lieferant: Calzature Esempio S.r.l., Italien
+§ 1 Gegenstand
+Der Lieferant stellt den Trailschuh Lumo her und liefert ihn an den Händler. Der Händler verkauft ihn in seinen Filialen, im Online-Shop und an Geschäftskunden in der Schweiz.
+§ 2 Lieferung und Preise
+1. Der Händler bestellt jeweils bis zum 15. des Monats für den Folgemonat.
+2. Die Preise stehen in der jährlichen Preisliste. Sie verstehen sich ohne Mehrwertsteuer.
+3. Rechnungen sind innert 45 Tagen zu bezahlen.
+§ 3 Neue Passform ab 1. April 2026
+1. Ab dem 1. April 2026 liefert der Lieferant den Lumo mit neuer Passform. Der Schuh fällt dadurch rund eine Nummer kleiner aus als bisher.
+2. Der Lieferant stellt dem Händler dafür bis zum 15. März 2026 eine angepasste Grössentabelle auf Deutsch, Französisch und Italienisch zur Verfügung.
+3. Der Händler veröffentlicht die angepasste Grössentabelle bis zum 1. April 2026 in allen Sprachen seines Online-Shops und in seinen Filialen.
+§ 4 Defekte Ware
+Defekte Schuhe ersetzt der Lieferant kostenlos. Der Händler meldet sie innert 14 Tagen, nachdem er den Defekt festgestellt hat.
+§ 5 Beteiligung an Retouren
+1. Kommen in einem Quartal mehr als 50 Schuhe des Modells Lumo mit dem Grund «Grösse/Passform» zurück, zahlt der Lieferant dem Händler 20 Franken für jede dieser Retouren.
+2. Gezählt werden alle Retouren aus der ganzen Schweiz. Massgebend ist das Datum der Retoure.
+3. Retouren aus anderen Gründen oder ohne Angabe eines Grundes zählen nicht.
+§ 6 Antrag und Frist
+1. Der Händler verlangt die Zahlung schriftlich und legt eine Liste der Retouren bei.
+2. Der Antrag muss spätestens 30 Tage nach dem Ende des Quartals beim Lieferanten eintreffen. Danach verfällt der Anspruch für dieses Quartal.
+§ 7 Ausnahme
+Der Lieferant zahlt nicht, wenn der Händler die Grössentabelle nach § 3 nicht in allen Sprachen richtig veröffentlicht hat und die Retouren darauf zurückgehen.
+§ 8 Dauer und Kündigung
+Der Vertrag gilt bis zum 31. Dezember 2027. Beide Seiten können ihn mit einer Frist von sechs Monaten auf das Ende eines Quartals kündigen.
+```
+
+</details>
+
+**Überlegt euch:**
+- Passen Genies zwei Antworten zusammen? Was hättet ihr ohne die zweite Frage geglaubt?
+- Würdet ihr das Geld verlangen? Was müsst ihr vorher im Unternehmen abklären?
+- Welche Verträge liegen bei euch als PDF, und niemand vergleicht sie mit den Daten?
+
+---
+
+### Bonus 3: Wer springt als Nächstes ab?
+
+Gipfelwerk hat Kunden verloren. Fragt euren Genie Agent:
+
+```text
+Was haben abgewanderte Kunden gemeinsam? Vergleiche sie mit aktiven Kunden, vor allem bei Support-Anfragen und Bearbeitungszeit.
+```
+
+```text
+Welche aktiven Kunden zeigen dasselbe Muster: mindestens eine Support-Anfrage mit mehr als 72 Stunden Bearbeitungszeit und kein Kauf seit dem 1. Juni 2026?
+```
+
+**Überlegt euch:**
+- Sagt Genie hier die Zukunft voraus, oder beschreibt es die Vergangenheit?
+- Ist die lange Wartezeit der Grund für die Abwanderung? Wie könntet ihr das herausfinden?
+- Was würdet ihr diesen Kunden am Montag anbieten?
+
+---
+
+### Bonus 4: Ein Dashboard für die CEO
+
+Öffnet Genie Code über das Symbol oben rechts, startet mit dem **+** einen neuen Chat und schickt diesen Text ab. Lasst den Tab offen, solange Genie arbeitet.
+
+```text
+Erstelle ein Dashboard mit dem Namen "Gipfelwerk Retouren" aus den Tabellen im Katalog gipfelwerk. Beachte die Beschreibungen der Tabellen und Spalten. Das Dashboard ist für die CEO und hat eine Seite.
+
+Zeige nur Retouren (typ = Retoure) aus dem Jahr 2026:
+1. Eine grosse Zahl: Anzahl Retouren in der Romandie
+2. Ein Säulendiagramm: Retouren in der Romandie pro Monat
+3. Ein Balkendiagramm: die fünf Produkte mit den meisten Retouren in der Romandie
+4. Ein Balkendiagramm: Retourengründe in der Romandie
+
+Gib jedem Diagramm einen Titel, der in einem Satz sagt, was man sieht.
+```
+
+Passt danach **eine** Sache an, in euren eigenen Worten. Zum Beispiel: «Färbe die Säulen ab April 2026 orange.»
+
+**Überlegt euch:**
+- Welche Entscheidung kann die CEO mit diesem Dashboard treffen?
+- Was würdet ihr weglassen?
+
+---
+
+### Bonus 5: Welche Kampagne war die beste?
+
+```text
+Welche Marketing-Kampagne war die erfolgreichste?
+```
+
+Schaut nach, woran Genie den Erfolg gemessen hat. Fragt danach mit einem anderen Massstab:
+
+```text
+Welche Kampagne hatte am meisten Klicks, und wie viel zugeordneten Umsatz brachte sie pro Franken Budget?
+```
+
+**Überlegt euch:** Welche Kampagne hätte gewonnen, wenn euer Marketing nur Klicks zählt? Was versteht ihr unter «erfolgreich»?
+
+---
+
+### Neue Daten für Bonus 6 und 7
+
+1. Öffnet Genie Code über das Symbol oben rechts, startet mit dem **+** einen neuen Chat und schickt diesen Text ab:
+
+```text
+Lade zwei CSV-Dateien aus dem Internet und speichere sie als Tabellen im Katalog gipfelwerk. Erstelle dafür ein neues Python-Notebook mit dem Namen "gipfelwerk_zusatzdaten" und führe es aus.
+
+- https://raw.githubusercontent.com/stefanko-ch/gipfelwerk/main/daten/schuhgroessen.csv -> gipfelwerk.verkauf.schuhgroessen
+- https://raw.githubusercontent.com/stefanko-ch/gipfelwerk/main/daten/suchanfragen.csv -> gipfelwerk.marketing.suchanfragen
+
+Lies jede Datei mit pandas.read_csv und speichere sie mit spark.createDataFrame(...).write.mode("overwrite").saveAsTable(...). Speichere die Spalte datum als Datum (DATE). Ändere keine Werte und keine anderen Tabellen.
+
+Speichere danach genau diese Beschreibungen als Kommentare in Unity Catalog:
+
+Tabelle schuhgroessen: Schuhbestellungen von Privatkunden seit April 2026, eine Zeile pro Bestellung. Ob ein Schuh zurückkam: Er wurde zurückgeschickt, wenn seine bestell_id in der Tabelle retouren_tickets mit typ = Retoure vorkommt.
+- bestell_id: Nummer der Bestellung, verweist auf die Tabelle verkaeufe.
+- modell: Name des Schuhs.
+- uebliche_groesse: Schuhgrösse, die der Kunde normalerweise trägt (EU).
+- bestellte_groesse: Schuhgrösse, die der Kunde bestellt hat (EU).
+
+Tabelle suchanfragen: Suchen im Online-Shop von Januar bis November 2026, eine Zeile pro Suche, ohne Angaben zur Person.
+- such_id: Eindeutige Nummer der Suche.
+- datum: Datum der Suche.
+- suchbegriff: Eingegebener Text, auf Deutsch, Französisch oder Italienisch.
+- sprache: Sprache des Shops: de, fr oder it.
+- treffer: Anzahl gefundene Produkte. 0 = der Shop hat nichts Passendes.
+- danach_bestellt: ja = nach der Suche wurde etwas bestellt.
+
+Zeige mir am Schluss nur eine Übersicht: Tabellenname und Anzahl Zeilen.
+```
+
+2. Kontrolle: `schuhgroessen` hat 2'161 Zeilen, `suchanfragen` 8'432.
+3. Fügt beide Tabellen (aus `verkauf` und `marketing`) eurem Genie Agent hinzu: **Configure**, **Data**, **Add**.
+
+Klappt das Laden nicht, hilft [Plan B](plan_b/README.md).
+
+---
+
+### Bonus 6: Welche Grösse sollen wir empfehlen?
+
+Im Kurs habt ihr herausgefunden, warum der Trailschuh Lumo zurückkommt. Könnte Gipfelwerk das verhindern? Und wie schlimm ist es wirklich? In den bisherigen Daten steht nur, wie viele Schuhe insgesamt verkauft wurden. Die neue Tabelle sagt, wie viele davon Lumos waren.
+
+```text
+Vergleiche beim Trailschuh Lumo zwei Gruppen: Kunden, die ihre übliche Grösse bestellt haben, und Kunden, die eine Nummer grösser bestellt haben. Wie viele Bestellungen gab es je Gruppe, und wie viel Prozent davon kamen zurück?
+```
+
+```text
+Zeige dasselbe für die anderen Schuhmodelle.
+```
+
+**Überlegt euch:**
+- Welchen Satz würdet ihr beim Lumo in den Shop schreiben?
+- Gilt der Tipp auch für die anderen Modelle?
+- Wie würde daraus ein Service, für den andere Händler bezahlen?
+
+---
+
+### Bonus 7: Was suchen Kunden, das wir nicht haben?
+
+```text
+Welche zehn Suchbegriffe ohne Treffer wurden am häufigsten eingegeben?
+```
+
+Schaut euch die Liste an. Meinen einige Begriffe dasselbe? Fragt nochmals:
+
+```text
+Fasse alle Suchbegriffe ohne Treffer nach ihrer Bedeutung zusammen, über alle drei Sprachen. Wie viele Suchen gab es pro Thema? Zeige auch, welche Begriffe du zu welchem Thema gezählt hast.
+```
+
+**Überlegt euch:**
+- Wie verändert sich die Rangliste, wenn man nach Bedeutung zählt?
+- Welches neue Angebot steckt darin?
+- Stimmen die Zahlen in Genies Text mit seiner eigenen Tabelle überein? Zählt nach.
+- Was verraten diese Daten nicht?
+
+---
+
+### Bonus 8: Eure Idee
+
+Ihr wisst jetzt, warum die Schuhe zurückkommen. Was macht Gipfelwerk aus seinen Daten? Wählt einen Weg:
+
+| Weg | Frage |
+| --- | --- |
+| Verbessern | Was machen wir ab morgen besser? |
+| Anreichern | Wie wird unser Angebot dank Daten wertvoller? |
+| Neu erfinden | Womit könnten wir neu Geld verdienen? |
+
+Ergänzt diesen Satz:
+
+> Wir lösen das Problem ________ für ________, indem wir ________. Dafür brauchen wir diese Daten: ________.
+
+Und dann für euer eigenes Unternehmen:
+
+> Die erste Frage, die wir unseren Daten stellen würden: ________. Beschreiben müsste die Daten: ________.
