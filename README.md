@@ -21,7 +21,10 @@ Ladet keine Daten aus eurem Unternehmen hoch. Das Konto ist nur zum Üben da.
 
 ## Schritt 1: Daten laden
 
-1. Klickt auf der Startseite im Eingabefeld auf **Code**. Das öffnet Genie Code.
+1. Klickt oben rechts auf das Symbol von Genie Code (roter Pfeil im Bild). Das öffnet Genie Code am rechten Rand.
+
+   <img src="assets/genie_code_symbol.png" alt="Oben rechts in Databricks: das Symbol von Genie Code, links neben dem Symbol mit den neun Punkten" width="434">
+
 2. Kopiert den ganzen Text unten (Symbol rechts oben im Kasten), fügt ihn ein und schickt ihn ab.
 3. Fragt Genie nach einer Erlaubnis, klickt auf **Allow**. Lasst den Browser-Tab offen, bis Genie fertig ist.
 
@@ -106,7 +109,7 @@ Schreibt beide Ergebnisse an die Tafel und vergleicht sie mit den anderen Teams.
 
 Genie kennt bisher nur Spalten wie `kn` und `st`. Jetzt erklärt ihr, was sie bedeuten.
 
-1. Geht zurück zu Genie Code und startet einen **neuen Chat**.
+1. Öffnet Genie Code wieder über das Symbol oben rechts und startet einen **neuen Chat**.
 2. Kopiert Prompt 2 hinein und schickt ihn ab.
 
 **Prompt 2**
