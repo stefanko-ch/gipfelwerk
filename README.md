@@ -89,11 +89,13 @@ Klappt es nicht, schreibt an Genie: «Es hat nicht funktioniert, bitte prüfe de
 
 ## Schritt 2: Fragen ohne Kontext
 
-1. Klickt links im Menü auf **Genie Agents** (roter Pfeil im Bild), dann oben rechts auf **New**.
+1. Klickt links im Menü auf **Genie Agents** (roter Pfeil im Bild), dann oben rechts auf **New** und auf **Create manually**.
 
    <img src="assets/genie_agents_menue.png" alt="Das Menü links in Databricks, mit dem Eintrag Genie Agents im Bereich Analytics" width="300">
 
    <img src="assets/genie_agents_new.png" alt="Die Seite Genie Agents, oben rechts der Knopf New" width="600">
+
+   <img src="assets/genie_agents_create_manually.png" alt="Das Menü des Knopfs New mit den Einträgen Create with Genie Code und Create manually; der Pfeil zeigt auf Create manually" width="350">
 
 2. Öffnet den Katalog `gipfelwerk` und wählt alle fünf Tabellen aus den drei Abteilungen `verkauf`, `kundendienst` und `marketing`. Klickt dann auf **Create**.
 3. Genie schlägt euch Beschreibungen und Beispiele vor. **Nehmt nichts davon an.** Das ist wichtig für das Experiment.
